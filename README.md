@@ -68,12 +68,12 @@ As the bunches pass back through the resonator grids they interact with the gap 
 13. Change the repeller voltage and read the power and frequency for each repeller voltage.
 
 ## Observation
+<img width="395" height="211" alt="image" src="https://github.com/user-attachments/assets/dcb27a20-3385-4154-9afc-cbaaf6a11e91" />
 
-*(Include your own table relevant to the experiment.)*
 
 ## Graph
+<img width="1041" height="912" alt="image" src="https://github.com/user-attachments/assets/3f52a97f-8954-4181-98f5-f5a234a48a4f" />
 
-*(Include your own graph relevant to the experiment.)*
 
 ## Precautions
 
@@ -89,5 +89,4 @@ As the bunches pass back through the resonator grids they interact with the gap 
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
 
 ## Conclusion
-
-*(Write your own.)*
+The mode characteristics of a reflex klystron is studied and the mode number, transit time, electronic tuning range (ETR) and electronic tuning sensitivity (ETS) is determined.
